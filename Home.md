@@ -7,6 +7,7 @@ U+3D1B6 kSEAL_DupSrc    K-00729
 # SEAL U+3D228 MCJK U+457C:䕼 (in SealSources.txt), U+457C:䕼 (in duplicates.tsv)
 U+3D228 kSEAL_DupSrc    K-07013 D-06991
 <img width="888" height="191" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
+<img width="886" height="193" alt="image" src="https://github.com/user-attachments/assets/187fdf1b-a492-4350-ab23-40be698c2c6d" />
 <img width="1397" height="118" alt="image" src="https://github.com/user-attachments/assets/47b6c9f2-8719-4cbe-a272-fa97149aa006" />
 <img width="1395" height="121" alt="image" src="https://github.com/user-attachments/assets/383ef5b9-4fab-4caa-8bd4-4a4829b99c6d" />
 
@@ -43,6 +44,7 @@ U+3D43C kSEAL_DupSrc    D-07635
 # SEAL U+3D626 MCJK U+8E1E:踞 (in SealSources.txt), U+8E1E:踞 (in duplicates.tsv)
 U+3D626 kSEAL_DupSrc    C-06138
 <img width="883" height="201" alt="image" src="https://github.com/user-attachments/assets/15549176-939d-4be4-9ddf-08f316688ed5" />
+<img width="884" height="192" alt="image" src="https://github.com/user-attachments/assets/121be748-577e-40f1-b164-2cd1ca5311b1" />
 <img width="1400" height="117" alt="image" src="https://github.com/user-attachments/assets/f27b3631-e306-447b-8c1e-da4001415fa5" />
 <img width="1393" height="119" alt="image" src="https://github.com/user-attachments/assets/bbd7c25b-6d62-47e8-b26d-f6af623360d2" />
 
@@ -85,12 +87,14 @@ U+3DE12 kSEAL_DupSrc    TH-07327 C-07601 K-07341 D-07315
 # SEAL U+3DE72 MCJK U+275CE:𧗎 (in SealSources.txt), U+275CE:𧗎 (in duplicates.tsv)
 U+3DE72 kSEAL_DupSrc    D-00636
 <img width="879" height="193" alt="image" src="https://github.com/user-attachments/assets/5df6dc40-a979-4e0c-813b-ffe3b9b9c5ba" />
+<img width="885" height="193" alt="image" src="https://github.com/user-attachments/assets/6afff767-a689-4148-841a-3954a70988cb" />
 <img width="1395" height="116" alt="image" src="https://github.com/user-attachments/assets/317c23d7-4b37-4df0-8f7c-bb47a7b3d893" />
 <img width="1390" height="118" alt="image" src="https://github.com/user-attachments/assets/8ff8e9a2-649f-43de-b8b6-af050a5ac67a" />
 
 # SEAL U+3DE73 MCJK U+275D8:𧗘 (in SealSources.txt), U+2709A:𧂚 (in duplicates.tsv)
 U+3DE73 kSEAL_DupSrc    D-00637
 <img width="882" height="196" alt="image" src="https://github.com/user-attachments/assets/4fe56af3-807f-41e3-b84e-5b290627cb0e" />
+<img width="886" height="190" alt="image" src="https://github.com/user-attachments/assets/6ae47485-dec2-4bc1-8f25-2ad41c147aa9" />
 <img width="1396" height="115" alt="image" src="https://github.com/user-attachments/assets/f7a2c331-1c88-4ce2-9789-765cebfc6795" />
 <img width="1390" height="119" alt="image" src="https://github.com/user-attachments/assets/48dc91d2-430d-47a6-a60a-94052d49e7de" />
 
@@ -103,6 +107,7 @@ U+3E003 kSEAL_DupSrc    TH-04191 C-04311 D-04175
 # SEAL U+3E0B3 MCJK U+69FE:槾 (in SealSources.txt), U+69FE:槾 (in duplicates.tsv)
 U+3E0B3 kSEAL_DupSrc    K-10163 D-10147
 <img width="886" height="192" alt="image" src="https://github.com/user-attachments/assets/e0c8dc94-936e-4179-a72e-4599c13eaf91" />
+<img width="884" height="197" alt="image" src="https://github.com/user-attachments/assets/e7597d5c-56f4-4983-9b50-b8d13b7a096a" />
 <img width="1388" height="116" alt="image" src="https://github.com/user-attachments/assets/88767a4d-80ce-41ae-9107-2a678cdde933" />
 <img width="1405" height="119" alt="image" src="https://github.com/user-attachments/assets/d05296bc-1ed7-4661-8be1-0ad07eed7d36" />
 
