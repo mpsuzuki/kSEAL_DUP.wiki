@@ -49,16 +49,20 @@ U+3D626 kSEAL_DupSrc    C-06138
 # SEAL U+3D685 MCJK U+5EFF:廿 (in SealSources.txt), U+5EFF:廿 (in duplicates.tsv)
 U+3D685 kSEAL_DupSrc    D-05181
 <img width="880" height="192" alt="image" src="https://github.com/user-attachments/assets/965ed2a9-ba22-4800-81c7-ec6688e72e5f" />
+<img width="1376" height="121" alt="image" src="https://github.com/user-attachments/assets/2380b2a4-31fe-41c7-816e-5b3dd2d00a3e" />
+<img width="1392" height="110" alt="image" src="https://github.com/user-attachments/assets/9958a535-7f5d-411f-8ea9-9b5f240fd4d7" />
 
 # SEAL U+3D72D MCJK U+8AA4:誤 (in SealSources.txt), U+8AA4:誤 (in duplicates.tsv)
 U+3D72D kSEAL_DupSrc    TH-01791 C-01856
 <img width="883" height="197" alt="image" src="https://github.com/user-attachments/assets/f51e7032-0afc-418e-b429-f5d0d8887fb7" />
+<img width="1374" height="119" alt="image" src="https://github.com/user-attachments/assets/f6c21f92-a734-4639-bbbe-c7cf7868a1b2" />
+<img width="1372" height="114" alt="image" src="https://github.com/user-attachments/assets/dd6f23a7-19f8-474e-bae4-eebcaad69cfc" />
 
 # SEAL U+3D72E MCJK U+8A7F:詿 (in SealSources.txt), U+8A7F:詿 (in duplicates.tsv)
 U+3D72E kSEAL_DupSrc    TH-01790 C-01855
 <img width="881" height="186" alt="image" src="https://github.com/user-attachments/assets/14439553-9875-4d6e-9997-f8b1cdad6600" />
-<img width="1376" height="121" alt="image" src="https://github.com/user-attachments/assets/2380b2a4-31fe-41c7-816e-5b3dd2d00a3e" />
-<img width="1392" height="110" alt="image" src="https://github.com/user-attachments/assets/9958a535-7f5d-411f-8ea9-9b5f240fd4d7" />
+<img width="1373" height="114" alt="image" src="https://github.com/user-attachments/assets/aa94c74d-db31-48fa-80c3-4cd275e3f480" />
+<img width="1371" height="115" alt="image" src="https://github.com/user-attachments/assets/2ca437e4-0247-4ce7-84e9-d8015838890c" />
 
 # SEAL U+3DB65 MCJK U+22F8D:𢾍 (in SealSources.txt), U+6556:敖,U+22F8D:𢾍 (in duplicates.tsv)
 U+3DB65 kSEAL_DupSrc    TH-04307 C-04439 K-04314 D-04292
