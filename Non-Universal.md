@@ -5,12 +5,18 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/cd3781ff-b97a-452c-bc42-5ab65038110f" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/9bec35b7-9bdc-4dbd-bdb4-44a0bd6cdbcb" />
 
+* 艸部: 苖：蓨也。从艸由聲。
+* 艸部: 苖：蓨也。從艸由聲。臣鍇曰、下從由。即爾雅注云未詳也。田溺反。臣次立曰、前巳有此重出。
+
 # SEAL U+3D43C MCJK U+3563:㕣 (in SealSources.txt), U+3563:㕣 (in duplicates.tsv)
 ```U+3D43C kSEAL_DupSrc    D-07635```
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/eacb9f19-c0ad-44e4-aaf2-edbd86a90208" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/653e613f-cf88-4efb-ac3a-411689447c53" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/aec6668d-295e-4d5b-bf42-fd1d4b8a865f" />
+
+* 口部:	㕣：山閒陷泥地。从口，从水敗皃。讀若沇州之沇。九州之渥地也，故以沇名焉。
+* 水部:	<sub>沇：沇水。出河東垣東王屋山。東爲洓。从水。允聲。</sub>㕣：古文沇如此。<sub>各本篆作沿。誤。今正。臣鉉等曰。口部已有。此重出。按口部小篆有㕣。然則鉉時不從水旁也。口部㕣下曰。山閒淊泥地。從口。從水敗皃。葢㕣字在古文則爲沇水、沇州。在小篆則訓山閒淊泥地。如孌字在籒文則訓順。在小篆則訓慕。皆同形而古今異義也。古文作㕣。小篆作沇。𣜩變作兖。此同義而古今異形也。</sub>
 
 # SEAL U+3D72D MCJK U+8AA4:誤 (in SealSources.txt), U+8AA4:誤 (in duplicates.tsv)
 ```U+3D72D kSEAL_DupSrc    TH-01791 C-01856```
@@ -19,12 +25,24 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f6c21f92-a734-4639-bbbe-c7cf7868a1b2" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/dd6f23a7-19f8-474e-bae4-eebcaad69cfc" />
 
+<br/>
+<img width="76" height="535" alt="image" src="https://github.com/user-attachments/assets/b4e410b0-6122-4c09-a33e-581798d0148d" />
+<img width="43" height="527" alt="image" src="https://github.com/user-attachments/assets/dab1b434-adf8-4ca1-9a19-fa49465d11a8" />
+<br/>
+
+
+* 言部:	誤：謬也。从言吳聲。
+* 言部:	誤：謬也。从言吳聲。
+
 # SEAL U+3D72E MCJK U+8A7F:詿 (in SealSources.txt), U+8A7F:詿 (in duplicates.tsv)
 ```U+3D72E kSEAL_DupSrc    TH-01790 C-01855```
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/14439553-9875-4d6e-9997-f8b1cdad6600" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/aa94c74d-db31-48fa-80c3-4cd275e3f480" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2ca437e4-0247-4ce7-84e9-d8015838890c" />
+
+* 言部:	詿：誤也。从言圭聲。古賣切。
+* 言部:	詿：誤也。从言隹省聲。古賣切。
 
 # SEAL U+3DE72 MCJK U+275CE:𧗎 (in SealSources.txt), U+275CE:𧗎 (in duplicates.tsv)
 ```U+3DE72 kSEAL_DupSrc    D-00636```
