@@ -58,8 +58,8 @@
 # SEAL U+3DE73 MCJK U+275D8:𧗘 (in SealSources.txt), U+2709A:𧂚 (in duplicates.tsv)
 ```U+3DE73 kSEAL_DupSrc    D-00637```
 
-<img data-unicode="U+3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4fe56af3-807f-41e3-b84e-5b290627cb0e" />
 <img data-unicode="U+3D2A2" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6ae47485-dec2-4bc1-8f25-2ad41c147aa9" />
+<img data-unicode="U+3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4fe56af3-807f-41e3-b84e-5b290627cb0e" />
 <img data-wg2n5211="00659:z" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f7a2c331-1c88-4ce2-9789-765cebfc6795" />
 <img data-wg2n5211="03642:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/48dc91d2-430d-47a6-a60a-94052d49e7de" />
 
@@ -82,8 +82,8 @@
 
 <img data-unicode="U+3E0B3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e0c8dc94-936e-4179-a72e-4599c13eaf91" />
 <img data-unicode="U+3F9EF" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e7597d5c-56f4-4983-9b50-b8d13b7a096a" />
-<img data-wg2n5211="10532:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/88767a4d-80ce-41ae-9107-2a678cdde933" />
 <img data-wg2n5211="04208:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d05296bc-1ed7-4661-8be1-0ad07eed7d36" />
+<img data-wg2n5211="10532:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/88767a4d-80ce-41ae-9107-2a678cdde933" />
 
 * 木部:	槾：杇也。从木曼聲。
 * 金部:	<sub>鏝：𨮯杇也。从金曼聲。</sub>鏝：或从木。臣鉉等案、木部巳有。此重出。
