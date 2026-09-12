@@ -47,10 +47,14 @@
 # SEAL U+3DE72 MCJK U+275CE:𧗎 (in SealSources.txt), U+275CE:𧗎 (in duplicates.tsv)
 ```U+3DE72 kSEAL_DupSrc    D-00636```
 
-<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5df6dc40-a979-4e0c-813b-ffe3b9b9c5ba" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6afff767-a689-4148-841a-3954a70988cb" />
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5df6dc40-a979-4e0c-813b-ffe3b9b9c5ba" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/317c23d7-4b37-4df0-8f7c-bb47a7b3d893" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8ff8e9a2-649f-43de-b8b6-af050a5ac67a" />
+
+* 艸部:	大徐本：<sub>菹：酢菜也。从艸沮聲。</sub>𦼬：或从皿。𧂚：或从缶。
+* 艸部:	段注本：<sub>菹：酢菜也。从艸。沮聲。</sub>𧗎：或从血。𧂚：或从缶。<sub>案二篆今本從皿。李燾本注或從血。五篇血部有𧗎𧂚二字。玉篇血部𧗎字下引周禮醯人七𧗎。菹或從血者。鄭君菜肉通稱之說是也。從缶者、謂鬱諸器中乃成也。菹醢通稱。故血部云𧗎、醢也。此艸部𧗎𧂚二字葢後人增之。</sub>
+* 血部:	𧗎：醢也。从血菹聲。
 
 # SEAL U+3DE73 MCJK U+275D8:𧗘 (in SealSources.txt), U+2709A:𧂚 (in duplicates.tsv)
 ```U+3DE73 kSEAL_DupSrc    D-00637```
@@ -60,12 +64,19 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f7a2c331-1c88-4ce2-9789-765cebfc6795" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/48dc91d2-430d-47a6-a60a-94052d49e7de" />
 
+* 艸部:	大徐本：<sub>菹：酢菜也。从艸沮聲。</sub>𦼬：或从皿。𧂚：或从缶。
+* 艸部:	段注本：<sub>菹：酢菜也。从艸。沮聲。</sub>𧗎：或从血。𧂚：或从缶。<sub>案二篆今本從皿。李燾本注或從血。五篇血部有𧗎𧂚二字。玉篇血部𧗎字下引周禮醯人七𧗎。菹或從血者。鄭君菜肉通稱之說是也。從缶者、謂鬱諸器中乃成也。菹醢通稱。故血部云𧗎、醢也。此艸部𧗎𧂚二字葢後人增之。</sub>
+* 血部:	𧗎：醢也。从血菹聲。
+
 # SEAL U+3E003 MCJK U+67C5:柅 (in SealSources.txt), U+67C5:柅 (in duplicates.tsv)
 ```U+3E003 kSEAL_DupSrc    TH-04191 C-04311 D-04175```
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/106bd0a3-d99b-4760-b523-c421df3b3345" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/811e9cf7-5459-428d-9779-7c42e42f5ecf" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0212697a-75ea-4e7f-b62d-57fe06f20ac8" />
+
+* 木部:	柅：木也。實如棃。从木尼聲。
+* 木部:	<sub>杘：籆柄也。从木尸聲。</sub>柅：杘或从木。尼聲。臣鉉等曰、柅、女氏切、木若棃。此重出。
 
 # SEAL U+3E0B3 MCJK U+69FE:槾 (in SealSources.txt), U+69FE:槾 (in duplicates.tsv)
 ```U+3E0B3 kSEAL_DupSrc    K-10163 D-10147```
