@@ -106,9 +106,15 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2d19030b-bc77-43a3-a809-901cd8240bfd" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0274d62c-e672-41bc-a798-7bd9cb10eb6d" />
 
+* 心部:	𢘁：疾利口也。从心从冊。《詩》曰：「相時𢘁民。」
+* 壺部:	𢘁：疾利口也。《書》曰：「相時𢘁民。」　臣鍇曰、今皆作憸册所言衆也。會意。先廉反。臣次立曰、疑此誤收巳見心部。
+
 # SEAL U+3F2C6 MCJK U+9591:閑 (in SealSources.txt), U+9591:閑 (in duplicates.tsv)
 ```U+3F2C6 kSEAL_DupSrc    K-04276```
 
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/645e4b00-db47-4f2e-b7f3-f973c2982bd4" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/be973c5f-fbde-47be-878c-57aa4da16d9f" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e832c84c-2fb1-44d3-af33-6a14b2ecec90" />
+
+* 門部:	閑：闌也。从門中有木。
+* 木部:	閑：止也。從木門。臣鍇曰、閑猶闌也。《易》曰、「閑有家。」陶潛有《閑情賦》謂「自閑止其情欲也。」候艱反。
