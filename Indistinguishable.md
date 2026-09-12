@@ -3,8 +3,8 @@
 
 <img data-unicode="U+3D228" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
 <img data-unicode="U+3ECE4" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/187fdf1b-a492-4350-ab23-40be698c2c6d" />
-<img data-wg2n5211="07268:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/47b6c9f2-8719-4cbe-a272-fa97149aa006" />
 <img data-wg2n5211="00537:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/383ef5b9-4fab-4caa-8bd4-4a4829b99c6d" />
+<img data-wg2n5211="07268:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/47b6c9f2-8719-4cbe-a272-fa97149aa006" />
 
 # SEAL U+3D626 MCJK U+8E1E:踞 (in SealSources.txt), U+8E1E:踞 (in duplicates.tsv)
 ```U+3D626 kSEAL_DupSrc    C-06138```
@@ -25,8 +25,8 @@
 ```U+3F38D kSEAL_DupSrc    K-03818 D-03795```
 
 <img data-unicode="U+3F38D" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/513dc559-e5d2-4874-a975-68767f8bd901" />
-<img data-wg2n5211="08935:e" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1191e400-b32f-4e54-8e63-cb0a7baf724e" />
 <img data-wg2n5211="03928:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6b9ff4db-ce0e-4f39-b5f4-9b1242be60d5" />
+<img data-wg2n5211="08935:e" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1191e400-b32f-4e54-8e63-cb0a7baf724e" />
 
 # SEAL U+3F4EA MCJK U+5B4C:孌 (in SealSources.txt), U+5B4C:孌 (in duplicates.tsv)
 ```U+3F4EA kSEAL_DupSrc    D-08865```
