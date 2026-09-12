@@ -96,6 +96,9 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7df0b166-026f-4ff5-b02b-6fe6efa147e6" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/cbe7b54b-57df-43ef-a251-69bc2d4e575f" />
 
+* 炙部:	炙：炮肉也。从肉在火上。凡炙之屬皆从炙。
+* 火部:	炙：炙肉也。從肉在火上。臣鍇曰、會意、之射反。又按、炙字別有。部注云、炮肉也、從月在火上、凡炙之屬皆從炙、之石反。此疑誤收。
+
 # SEAL U+3EE9D MCJK U+2263C:𢘼 (in SealSources.txt), U+22601:𢘁 (in duplicates.tsv)
 ```U+3EE9D kSEAL_DupSrc    K-07254```
 
