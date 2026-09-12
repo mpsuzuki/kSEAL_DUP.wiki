@@ -86,6 +86,9 @@
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/88767a4d-80ce-41ae-9107-2a678cdde933" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d05296bc-1ed7-4661-8be1-0ad07eed7d36" />
 
+* 木部:	槾：杇也。从木曼聲。
+* 金部:	<sub>鏝：𨮯杇也。从金曼聲。</sub>鏝：或从木。臣鉉等案、木部巳有。此重出。
+
 # SEAL U+3ED9C MCJK U+7099:炙 (in SealSources.txt), U+7099:炙 (in duplicates.tsv)
 ```U+3ED9C kSEAL_DupSrc    K-07050```
 
