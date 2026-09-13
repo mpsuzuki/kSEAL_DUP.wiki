@@ -24,6 +24,7 @@
 ```U+3D685 kSEAL_SubstituteFor    D-05181```
 
 <img data-unicode="U+3D685" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/965ed2a9-ba22-4800-81c7-ec6688e72e5f" />
+<img data-unicode="U+3E548..3E54A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e3ee5523-3838-4b46-9789-192e551bf04e" />
 <img data-wg2n5211="01643:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2380b2a4-31fe-41c7-816e-5b3dd2d00a3e" />
 <img data-wg2n5211="D05178:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/9958a535-7f5d-411f-8ea9-9b5f240fd4d7" />
 
