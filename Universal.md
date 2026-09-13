@@ -59,7 +59,7 @@
 ```U+3DC96 kSEAL_SubstituteFor    TH-02259 C-02340 K-02266 D-02244```
 
 <img data-unicode="U+3DC96" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6db0f9f3-dad4-4079-949a-adf9f6d3729d" />
-
+<img data-unicode="U+3D943..3D944" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/16df01c6-6638-4652-a551-8cfbe7b3369f" />
 <img data-wg2n5211="03173:z" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/573aabba-a9ad-4027-b306-ba504c067538" />
 <img data-wg2n5211="02340:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7ef21994-967f-4ea0-ad18-46631914d333" />
 
@@ -70,7 +70,7 @@
 ```U+3DE12 kSEAL_SubstituteFor    TH-07327 C-07601 K-07341 D-07315```
 
 <img data-unicode="U+3DE12" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/dfd8569d-2ac2-479b-a02b-fbfe130a9b02" />
-<img data-unicode="U+3D943..3D944" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/16df01c6-6638-4652-a551-8cfbe7b3369f" />
+<img data-unicode="U+3EE39..3EE3A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/549e99f1-3abe-4aa2-ab4c-98b420f803d4" />
 <img data-wg2n5211="03747:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/9d4c961a-10ec-46b1-a2b8-578c6ffd6207" />
 <img data-wg2n5211="07601:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d515ec31-0697-4653-8f17-1813300e9fc7" />
 
