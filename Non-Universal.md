@@ -2,6 +2,7 @@
 ```U+3D1B6 kSEAL_SubstituteFor    K-00729```
 
 <img data-unicode="U+3D1B6" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/ed6f00d1-cd3b-4732-8d68-c99e85d31ff6" />
+<img data-unicode="U+3D12E" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/fd63860a-858c-41b6-b0ce-9602a6f2bfc3" />
 <img data-unicode="U+3D2F7..3F2F8"width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8a36a42a-71de-43f6-8216-148b152e5532" />
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/cdbeb55b-00e5-4443-ace5-20918d2d5143" />
 
