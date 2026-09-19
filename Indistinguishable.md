@@ -13,7 +13,11 @@
 ```U+3D626 kSEAL_SubstituteFor    C-06138```
 
 <img data-unicode="U+3D626" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/15549176-939d-4be4-9ddf-08f316688ed5" />
+<!-
 <img data-unicode="U+3E85A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/121be748-577e-40f1-b164-2cd1ca5311b1" />
+->
+<img data-unicode="U+3E859..3E85B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d5fb4a7e-82c5-4d32-aacf-d72af2ffbf2b" />
+
 <img data-wg2n5211="01549:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f27b3631-e306-447b-8c1e-da4001415fa5" />
 <img data-wg2n5211="06138:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/bbd7c25b-6d62-47e8-b26d-f6af623360d2" />
 
