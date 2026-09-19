@@ -34,10 +34,9 @@
 # SEAL U+3F38D MCJK U+22C40:𢱀 (in SealSources.txt), U+22C40:𢱀 (in duplicates.tsv)
 ```U+3F38D kSEAL_SubstituteFor    K-03818 D-03795```
 
-<img data-unicode="U+3DF98" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8d6dfa02-5289-4131-9c20-9491404672ca" />
-<img data-unicode="U+3F38D" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/513dc559-e5d2-4874-a975-68767f8bd901" />
 <img data-unicode="U+3DF97..3DF98" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/64662c8d-71fd-4f04-9cee-ceecb7f17f89" />
 <img data-unicode="U+3DF99" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1b428444-ee10-47c3-b2e5-a06964c4eb81" />
+<img data-unicode="U+3F38D" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/513dc559-e5d2-4874-a975-68767f8bd901" />
 
 <img data-wg2n5211="03928:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6b9ff4db-ce0e-4f39-b5f4-9b1242be60d5" />
 <img data-wg2n5211="08935:e" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1191e400-b32f-4e54-8e63-cb0a7baf724e" />
