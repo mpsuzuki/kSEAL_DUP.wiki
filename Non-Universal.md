@@ -91,7 +91,7 @@
 ```U+3E0B3 kSEAL_SubstituteFor    K-10163 D-10147```
 
 <img data-unicode="U+3E0B3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e0c8dc94-936e-4179-a72e-4599c13eaf91" />
-<img data-unicode="U+3F9EF" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e7597d5c-56f4-4983-9b50-b8d13b7a096a" />
+<img data-unicode="U+3F9EE..3F9F0" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5aee014e-4975-40c5-9ded-2ce81d105e49" />
 <img data-wg2n5211="04208:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d05296bc-1ed7-4661-8be1-0ad07eed7d36" />
 <img data-wg2n5211="10532:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/88767a4d-80ce-41ae-9107-2a678cdde933" />
 
