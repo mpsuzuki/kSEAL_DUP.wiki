@@ -2,7 +2,8 @@
 ```U+3D228 kSEAL_SubstituteFor    K-07013 D-06991```
 
 <img data-unicode="U+3D228" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
-<img data-unicode="U+3ECE4" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/187fdf1b-a492-4350-ab23-40be698c2c6d" />
+<img data-unicode="U+3ECE3..3ECE5" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6f4a3420-464a-421f-9ba6-b5faafb8b0a3" />
+<img  width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/187fdf1b-a492-4350-ab23-40be698c2c6d" />
 <img data-wg2n5211="00537:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/383ef5b9-4fab-4caa-8bd4-4a4829b99c6d" />
 <img data-wg2n5211="07268:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/47b6c9f2-8719-4cbe-a272-fa97149aa006" />
 
