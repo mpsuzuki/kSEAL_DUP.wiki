@@ -51,7 +51,7 @@
 # SEAL U+3F4EA MCJK U+5B4C:孌 (in SealSources.txt), U+5B4C:孌 (in duplicates.tsv)
 ```U+3F4EA kSEAL_SubstituteFor    D-08865```
 
-<img data-unicode="U+3F4A8" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/52783b97-86d9-4b77-a47d-1ed00b82572d" />
+<img data-unicode="U+3F4A7..3F4A9" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c9a6edaf-ad76-47fa-8140-ec970e737f0b" />
 <img data-unicode="U+3F4EA" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5f2dc528-07a0-474f-b3c2-b12a52ce5e6a" />
 <img data-wg2n5211="09210:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/642e403d-a1a3-41fb-a3fd-b021e307693e" />
 <img data-wg2n5211="09275:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/0b65a559-975b-496c-a2dd-f2493875bfd3" />
