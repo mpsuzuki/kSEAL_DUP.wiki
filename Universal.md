@@ -3,6 +3,8 @@
 
 <img data-unicode="U+5439" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/58ba4f31-f42b-4fd8-a5fa-fb68fcca4aa4" />
 <img data-unicode="U+3E8E9..3E8EA" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d1035be3-dee5-482d-8627-070f6c7f0117" />
+<img data-unicode="U+3E902..3E903" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e2dd902e-7727-4091-be53-a83aad41af14" />
+
 <img data-wg2n5211="00921:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/44cd91db-f089-43e2-84c5-a4cef027891d" />
 <img data-wg2n5211="06277:z" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f86b24f8-19f0-4b28-85c1-15a85d8acb96" />
 
