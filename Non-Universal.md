@@ -101,7 +101,7 @@
 # SEAL U+3ED9C MCJK U+7099:炙 (in SealSources.txt), U+7099:炙 (in duplicates.tsv)
 ```U+3ED9C kSEAL_SubstituteFor    K-07050```
 
-<img data-unicode="U+3ED9C" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/9388423a-d57e-4fed-b301-dbddbef50e77" />
+<img data-unicode="U+3ED9B..3ED9E" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1dad820c-267c-42dd-b1ac-4cc565146ba5" />
 <img data-unicode="U+3ED0A..3ED0B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/29ba4dbe-81bb-43c7-8ca1-5e4a7bb65953" />
 <img data-wg2n5211="07447:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7df0b166-026f-4ff5-b02b-6fe6efa147e6" />
 <img data-wg2n5211="K07050:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/cbe7b54b-57df-43ef-a251-69bc2d4e575f" />
