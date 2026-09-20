@@ -55,8 +55,8 @@
 # SEAL U+3DE72 MCJK U+275CE:𧗎 (in SealSources.txt), U+275CE:𧗎 (in duplicates.tsv)
 ```U+3DE72 kSEAL_SubstituteFor    D-00636```
 
-<img data-unicode="U+3D2A1" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6afff767-a689-4148-841a-3954a70988cb" />
-<img data-unicode="U+3DE72" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5df6dc40-a979-4e0c-813b-ffe3b9b9c5ba" />
+<img data-unicode="U+3D2A0..3D2A3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/479fcc0d-e757-477a-94a4-031e8f259032" />
+<img data-unicode="U+3DE72..3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/61572299-a11e-431b-b3bb-19a15f22945a" />
 <img data-wg2n5211="00658:z" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/317c23d7-4b37-4df0-8f7c-bb47a7b3d893" />
 <img data-wg2n5211="03641:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/8ff8e9a2-649f-43de-b8b6-af050a5ac67a" />
 
@@ -67,8 +67,8 @@
 # SEAL U+3DE73 MCJK U+275D8:𧗘 (in SealSources.txt), U+2709A:𧂚 (in duplicates.tsv)
 ```U+3DE73 kSEAL_SubstituteFor    D-00637```
 
-<img data-unicode="U+3D2A2" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6ae47485-dec2-4bc1-8f25-2ad41c147aa9" />
-<img data-unicode="U+3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4fe56af3-807f-41e3-b84e-5b290627cb0e" />
+<img data-unicode="U+3D2A0..3D2A3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/479fcc0d-e757-477a-94a4-031e8f259032" />
+<img data-unicode="U+3DE72..3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/61572299-a11e-431b-b3bb-19a15f22945a" />
 <img data-wg2n5211="00659:z" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f7a2c331-1c88-4ce2-9789-765cebfc6795" />
 <img data-wg2n5211="03642:_" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/48dc91d2-430d-47a6-a60a-94052d49e7de" />
 
