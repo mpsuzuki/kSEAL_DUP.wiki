@@ -1,4 +1,4 @@
-# SEAL U+3D228 MCJK U+457C:䕼 (in SealSources.txt), U+457C:䕼 (in duplicates.tsv)
+# A.5.1 U+3D228:䕼
 ```U+3D228 kSEAL_SubstituteFor    K-07013 D-06991```
 
 <img data-unicode="U+3D228" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
@@ -10,7 +10,7 @@
 * 艸部:	䕼：艸也。从艸難聲。
 * 火部:	<sub>然：燒也。从火肰聲。</sub>䕼：或人从𩁘。臣鉉等案、艸部有䕼、注云「艸也。」　此重出。
 
-# SEAL U+3D626 MCJK U+8E1E:踞 (in SealSources.txt), U+8E1E:踞 (in duplicates.tsv)
+# A.4.3 U+3D626:踞
 ```U+3D626 kSEAL_SubstituteFor    C-06138```
 
 <img data-unicode="U+3D626" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/15549176-939d-4be4-9ddf-08f316688ed5" />
@@ -22,7 +22,7 @@
 * 足部:	踞：蹲也。从足居聲。居御切。
 * 尸部:	<sub>居：蹲也。从尸古者，居从古。九魚切。</sub>踞：俗居从足。
 
-# SEAL U+3D685 MCJK U+5EFF:廿 (in SealSources.txt), U+5EFF:廿 (in duplicates.tsv)
+# A.4.4 U+3D685:廿
 ```U+3D685 kSEAL_SubstituteFor    D-05181```
 
 <img data-unicode="U+3D685" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/965ed2a9-ba22-4800-81c7-ec6688e72e5f" />
@@ -34,7 +34,7 @@
 * 十部:	廿：二十并也。古文省。
 * 疒部:	<sub>疾：病也。从𤕫。矢聲。𥏴：籒文疾。</sub>廿：古文。<sub>各本篆體作「𤶅」。是仍與小篆無異。今正。攷𥩓篆下曰。「廿」、古文疾。童篆下曰。「廿」、古文以爲疾。此「廿」爲古文疾之明證。<u>而集韵、類篇皆曰。「廿」、古文疾。𥏴、籒文疾。</u>此丁度所見不誤之明證也。其曰籒文作「𥏴」又作「𤶅」者、乃當其時巳有誤本同今本。而因倂入之、又譌古爲籒也。</sub>
 
-# SEAL U+3F38D MCJK U+22C40:𢱀 (in SealSources.txt), U+22C40:𢱀 (in duplicates.tsv)
+# A.4.13 U+3F38D:𢱀
 ```U+3F38D kSEAL_SubstituteFor    K-03818 D-03795```
 
 <img data-unicode="U+3DF97..3DF98" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/64662c8d-71fd-4f04-9cee-ceecb7f17f89" />
@@ -48,7 +48,7 @@
 * 手部:	𢱀：束也。<sub>束者、縳也。鄉飲酒義曰。西方者秋。秋之爲言愁也。愁讀爲揫。按韋部𩏶、收束也。或从要作𩏶。或从秋手作揫。揫卽𢱀。然則此篆實爲重出也。</sub>从手。秌聲。<sub>卽由切。三部。</sub>詩曰。百祿是𢱀。<sub>商頌長發文。今詩作遒。傳曰。遒、聚也。</sub>
 * 韋部:	<sub>𩏷：收束也。从韋𥼚聲。讀若酋。臣鉉等曰、𥼚側角切。聲不相近未詳。即由切。𥾀：𩏶或从要。</sub>揫：𩏶或从秋手。
 
-# SEAL U+3F4EA MCJK U+5B4C:孌 (in SealSources.txt), U+5B4C:孌 (in duplicates.tsv)
+# A.5.3 U+3F4EA:孌
 ```U+3F4EA kSEAL_SubstituteFor    D-08865```
 
 <img data-unicode="U+3F4A7..3F4A9" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c9a6edaf-ad76-47fa-8140-ec970e737f0b" />
