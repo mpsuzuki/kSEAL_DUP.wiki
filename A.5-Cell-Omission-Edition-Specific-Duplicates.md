@@ -1,5 +1,5 @@
 # A.5.1 U+3D228:䕼
-```U+3D228 kSEAL_SubstituteFor    K-07013 D-06991```
+```U+3D228	kSEAL_SubstituteFor	D-06991 K-07013```
 
 <img data-unicode="U+3D228" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
 <img data-unicode="U+3ECE3..3ECE5" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6f4a3420-464a-421f-9ba6-b5faafb8b0a3" />
@@ -12,7 +12,7 @@
 
 
 # A.5.2 U+3D43C:㕣
-```U+3D43C kSEAL_SubstituteFor    D-07635```
+```U+3D43C	kSEAL_SubstituteFor	D-07635```
 
 <img data-unicode="U+3D43C" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/eacb9f19-c0ad-44e4-aaf2-edbd86a90208" />
 <img data-unicode="U+3EF8F..3EF91" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d914b034-a629-47fc-9bf3-41fe04ca1095" />
@@ -24,7 +24,7 @@
 * 水部:	<sub>沇：沇水。出河東垣東王屋山。東爲洓。从水。允聲。</sub>㕣：古文沇如此。<sub>各本篆作沿。誤。今正。臣鉉等曰。口部已有。此重出。按口部小篆有㕣。然則鉉時不從水旁也。口部㕣下曰。山閒淊泥地。從口。從水敗皃。葢㕣字在古文則爲沇水、沇州。在小篆則訓山閒淊泥地。如孌字在籒文則訓順。在小篆則訓慕。皆同形而古今異義也。古文作㕣。小篆作沇。𣜩變作兖。此同義而古今異形也。</sub>
 
 # A.5.3 U+3D626:踞
-```U+3D626 kSEAL_SubstituteFor    C-06138```
+```U+3D626	kSEAL_SubstituteFor	C-06138```
 
 <img data-unicode="U+3D626" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/15549176-939d-4be4-9ddf-08f316688ed5" />
 <img data-unicode="U+3E859..3E85B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d5fb4a7e-82c5-4d32-aacf-d72af2ffbf2b" />
@@ -36,7 +36,7 @@
 * 尸部:	<sub>居：蹲也。从尸古者，居从古。九魚切。</sub>踞：俗居从足。
 
 # A.5.4 U+3D685:廿
-```U+3D685 kSEAL_SubstituteFor    D-05181```
+```U+3D685	kSEAL_SubstituteFor	D-05181```
 
 <img data-unicode="U+3D685" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/965ed2a9-ba22-4800-81c7-ec6688e72e5f" />
 <img data-unicode="U+3E548..3E54B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c1a04f43-c658-460d-897f-018c29ca0a0e" />
@@ -48,7 +48,7 @@
 * 疒部:	<sub>疾：病也。从𤕫。矢聲。𥏴：籒文疾。</sub>廿：古文。<sub>各本篆體作「𤶅」。是仍與小篆無異。今正。攷𥩓篆下曰。「廿」、古文疾。童篆下曰。「廿」、古文以爲疾。此「廿」爲古文疾之明證。<u>而集韵、類篇皆曰。「廿」、古文疾。𥏴、籒文疾。</u>此丁度所見不誤之明證也。其曰籒文作「𥏴」又作「𤶅」者、乃當其時巳有誤本同今本。而因倂入之、又譌古爲籒也。</sub>
 
 # A.5.5 U+3DE72:𧗎
-```U+3DE72 kSEAL_SubstituteFor    D-00636```
+```U+3DE72	kSEAL_SubstituteFor	D-00636```
 
 <img data-unicode="U+3D2A0..3D2A3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/479fcc0d-e757-477a-94a4-031e8f259032" />
 <img data-unicode="U+3DE72..3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/61572299-a11e-431b-b3bb-19a15f22945a" />
@@ -60,7 +60,7 @@
 * 血部:	𧗎：醢也。从血菹聲。
 
 # A.5.6 U+3DE73:𧗘
-```U+3DE73 kSEAL_SubstituteFor    D-00637```
+```U+3DE73	kSEAL_SubstituteFor	D-00637```
 
 <img data-unicode="U+3D2A0..3D2A3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/479fcc0d-e757-477a-94a4-031e8f259032" />
 <img data-unicode="U+3DE72..3DE73" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/61572299-a11e-431b-b3bb-19a15f22945a" />
@@ -72,7 +72,7 @@
 * 血部:	𧗎：醢也。从血菹聲。
 
 # A.5.7 U+3E0B3:槾
-```U+3E0B3 kSEAL_SubstituteFor    K-10163 D-10147```
+```U+3E0B3	kSEAL_SubstituteFor	D-10147 K-10163```
 
 <img data-unicode="U+3E0B3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e0c8dc94-936e-4179-a72e-4599c13eaf91" />
 <img data-unicode="U+3F9EE..3F9F0" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5aee014e-4975-40c5-9ded-2ce81d105e49" />
@@ -83,7 +83,7 @@
 * 金部:	<sub>鏝：𨮯杇也。从金曼聲。</sub>鏝：或从木。臣鉉等案、木部巳有。此重出。
 
 # A.5.8 U+3F38D:𢱀
-```U+3F38D kSEAL_SubstituteFor    K-03818 D-03795```
+```U+3F38D	kSEAL_SubstituteFor	D-03795 K-03818```
 
 <img data-unicode="U+3DF97..3DF98" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/64662c8d-71fd-4f04-9cee-ceecb7f17f89" />
 <img data-unicode="U+3DF99" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1b428444-ee10-47c3-b2e5-a06964c4eb81" />
@@ -97,7 +97,7 @@
 * 韋部:	<sub>𩏷：收束也。从韋𥼚聲。讀若酋。臣鉉等曰、𥼚側角切。聲不相近未詳。即由切。𥾀：𩏶或从要。</sub>揫：𩏶或从秋手。
 
 # A.5.9 U+3F4EA:孌
-```U+3F4EA kSEAL_SubstituteFor    D-08865```
+```U+3F4EA	kSEAL_SubstituteFor	D-08865```
 
 <img data-unicode="U+3F4A7..3F4A9" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c9a6edaf-ad76-47fa-8140-ec970e737f0b" />
 <img data-unicode="U+3F4EA" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5f2dc528-07a0-474f-b3c2-b12a52ce5e6a" />

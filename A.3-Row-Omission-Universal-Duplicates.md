@@ -1,5 +1,5 @@
 # A.3.1 U+3D3AB:"吹"
-```U+3D3AB kSEAL_SubstituteFor    TH-06060 C-06277 K-06094 D-06050```
+```U+3D3AB	kSEAL_SubstituteFor	C-06277 D-06050 K-06094 TH-06060```
 
 <img data-unicode="U+5439" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/58ba4f31-f42b-4fd8-a5fa-fb68fcca4aa4" />
 <img data-unicode="U+3E8E9..3E8EA" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d1035be3-dee5-482d-8627-070f6c7f0117" />
@@ -12,7 +12,7 @@
 * 欠部:	吹：出气也。从欠从口。
 
 # A.3.2 U+3D3DD:"𠮢" (右)
-```U+3D3DD kSEAL_SubstituteFor    TH-02078 C-02157 K-02083 D-02061```
+```U+3D3DD	kSEAL_SubstituteFor	C-02157 D-02061 K-02083 TH-02078```
 
 <img data-unicode="U+3D3DD" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/a3da31e8-9bb9-4820-88c3-afa04ef16d88" />
 <img data-unicode="U+3D888..3D889" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/3129d2fe-e5c1-4728-9a0f-b00e39d3ca16" />
@@ -23,7 +23,7 @@
 * 又部:	右：手口相助也。从又从口。
 
 # A.3.3 U+3D406:"𠮱", 吁
-```U+3D406 kSEAL_SubstituteFor    TH-03407 C-03518 K-03416 D-03397```
+```U+3D406	kSEAL_SubstituteFor	C-03518 D-03397 K-03416 TH-03407```
 
 <img data-unicode="U+3D406" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/dbff2d3c-5514-4220-8cfc-ca744008dfdd" />
 <img data-unicode="U+3DDF4..3DDF5" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/15805d28-19b7-499f-8451-bd274573765f" />
@@ -34,7 +34,7 @@
 * 亏部:	𠮱：驚語也。从口从亏，亏亦聲。
 
 # A.3.4 U+3D421:"否"
-```U+3D421 kSEAL_SubstituteFor    TH-08352 C-08670 K-08365 D-08341```
+```U+3D421	kSEAL_SubstituteFor	C-08670 D-08341 K-08365 TH-08352```
 
 <img data-unicode="U+3D421" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/481c4bff-0dc8-44c3-ad10-76ea59a9ac80" />
 <img data-unicode="U+3F27C..3F27D" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/53f8ef4c-d2ba-4e23-b638-1af910f3c75a" />
@@ -45,7 +45,7 @@
 * 不部:	否：不也。从口从不，不亦聲。
 
 # A.3.5 U+3DB65:"𢾍", 敖
-```U+3DB65 kSEAL_SubstituteFor    TH-04307 C-04439 K-04314 D-04292```
+```U+3DB65	kSEAL_SubstituteFor	C-04439 D-04292 K-04314 TH-04307```
 
 <img data-unicode="U+3DB65" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/49dcb9ce-8352-45e8-a514-c36e6b9f72ac" />
 <img data-unicode="U+3E19B..3E19C" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/cc021d6c-18c2-4164-9cd6-545047888210" />
@@ -56,7 +56,7 @@
 * 出部:	敖：游也。从出从放。
 
 # A.3.6 U+3DC96:"剫"
-```U+3DC96 kSEAL_SubstituteFor    TH-02259 C-02340 K-02266 D-02244```
+```U+3DC96	kSEAL_SubstituteFor	C-02340 D-02244 K-02266 TH-02259```
 
 <img data-unicode="U+3DC96" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6db0f9f3-dad4-4079-949a-adf9f6d3729d" />
 <img data-unicode="U+3D943..3D944" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/16df01c6-6638-4652-a551-8cfbe7b3369f" />
@@ -67,7 +67,7 @@
 * 攴部:	<sub>𢾅：閉也。从攴度聲。讀若杜。</sub>剫：𢾅或从刀。
 
 # A.3.7 U+3DE12:"愷"
-```U+3DE12 kSEAL_SubstituteFor    TH-07327 C-07601 K-07341 D-07315```
+```U+3DE12	kSEAL_SubstituteFor	C-07601 D-07315 K-07341 TH-07327```
 
 <img data-unicode="U+3DE12" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/dfd8569d-2ac2-479b-a02b-fbfe130a9b02" />
 <img data-unicode="U+3EE39..3EE3A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/549e99f1-3abe-4aa2-ab4c-98b420f803d4" />
@@ -78,7 +78,7 @@
 * 心部:	愷：樂也。从心豈聲。
 
 # A.3.8 U+3E923:"𣢜"
-```U+3E923 kSEAL_SubstituteFor    TH-01029 C-01062 K-01035 D-01023```
+```U+3E923	kSEAL_SubstituteFor	C-01062 D-01023 K-01035 TH-01029```
 
 <img data-unicode="U+3D438..3D439" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/9b31a130-f58e-425a-a891-bf41ff888a60" />
 <img data-unicode="U+3E923" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/001ab57b-9ed0-4af6-aff0-e9e16722acce" />
@@ -89,7 +89,7 @@
 * 口部:	<sub>呦：鹿鳴聲也。从口幼聲。</sub>𣢜：呦或从欠。
 
 # A.3.9 U+3EE4E:"悊"
-```U+3EE4E kSEAL_SubstituteFor    TH-00899 C-00932 K-00906 D-00894```
+```U+3EE4E	kSEAL_SubstituteFor	C-00932 D-00894 K-00906 TH-00899```
 
 <img data-unicode="U+3D3B5..3D3B6" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/d931be0c-f1a3-4e39-a05b-1a5a9663e6e7" />
 <img data-unicode="U+3EE4E" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c161be6a-d4a5-4199-8547-f73daeeccfd1" />
@@ -100,7 +100,7 @@
 * 心部:	悊：敬也。从心折聲。
 
 # A.3.10 U+3EFE3:"𰝇", 涶
-```U+3EFE3 kSEAL_SubstituteFor    TH-00881 C-00914 K-00887 D-00876```
+```U+3EFE3	kSEAL_SubstituteFor	C-00914 D-00876 K-00887 TH-00881```
 
 <img data-unicode="U+3D3A4..3D3A5" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/55601340-c047-4cb5-90ee-d7667db8d422" />
 <img data-unicode="U+3EFE3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/98b99bd1-c600-4f97-a2f4-4c1d08cae35d" />
@@ -111,7 +111,7 @@
 * 水部:	涶：河津也。在西河西。从水𡍮聲。
 
 # A.3.11 U+3F322:"𢭤"
-```U+3F322 kSEAL_SubstituteFor    TH-02063 C-02141 K-02068 D-02046```
+```U+3F322	kSEAL_SubstituteFor	C-02141 D-02046 K-02068 TH-02063```
 
 <img data-unicode="U+3D879..3D87A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/c2106991-e57e-4abf-9cce-5a75d8a97768" />
 <img data-unicode="U+3F322" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4aebc552-28bb-4986-a665-4b5aee38693d" />
@@ -122,7 +122,7 @@
 * 手部:	㧬：𢹬也。从手𢀜聲。
 
 # A.3.12 U+3F792:"蝥"
-```U+3F792 kSEAL_SubstituteFor    TH-09707 C-10070 K-09722 D-09705```
+```U+3F792	kSEAL_SubstituteFor	C-10070 D-09705 K-09722 TH-09707```
 
 <img data-unicode="U+3F792" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/4df4c4e7-278f-41ff-a169-7faafa06ea58" />
 <img data-unicode="U+3F819..3F81A" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/b14a1f28-8e6e-4c14-b9d9-1fb1d5025a37" />
@@ -133,7 +133,7 @@
 * 虫部:	蝥：螌蝥也。从虫敄聲。
 
 # A.3.13 U+3FADF:輟
-```U+3FADF kSEAL_SubstituteFor    TH-05346 C-05517 K-05355 D-05334```
+```U+3FADF	kSEAL_SubstituteFor	C-05517 D-05334 K-05355 TH-05346```
 
 <img data-unicode="U+3E5E5..3E5E6" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e1fb58f4-a971-47c7-8598-6297257f4702" />
 <img data-unicode="U+3FADF" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/7566f103-5537-434c-8460-bc9ed1cbeab0" />
@@ -144,7 +144,7 @@
 * 車部:	輟：車小缺復合者。从車叕聲。
 
 # A.3.14 U+3FB61:院
-```U+3FB61 kSEAL_SubstituteFor    TH-05054 C-05222 K-05061 D-05039```
+```U+3FB61	kSEAL_SubstituteFor	C-05222 D-05039 K-05061 TH-05054```
 
 <img data-unicode="U+3E4B9..3E4BA" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/3b449d98-a381-414a-afd9-e6cb17992848" />
 <img data-unicode="U+3FEB61" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/479f9dce-ecbd-4ac9-bcbe-b0f1adb28218" />
