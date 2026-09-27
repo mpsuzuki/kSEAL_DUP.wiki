@@ -22,10 +22,18 @@ def parse_args():
   parser.add_argument("--dry-run", "-n", action="store_true",
     help="print the contents to be written in the output, but do not write"
   )
+  parser.add_argument("--sort-prefixes", "--sort-prefix", default=None,
+    help="define the order of the prefixes to sort the glyph names"
+  )
   parser.add_argument("files", nargs="*",
     help="files to be processed"
   )
+
   args = parser.parse_args()
+  if args.sort_prefixes is not None:
+    args.sort_prefixes = args.sort_prefixes.split(",")
+
+
   return args
 
 def backup(args, path_source: Path):
@@ -61,7 +69,31 @@ def main():
         ucs = toks[0]
         prop_key = toks[1]
         prop_values = toks[2:]
-        prop_values_sorted = " ".join(sorted(prop_values))
+        if args.sort_prefixes is None:
+          prop_values_sorted = " ".join(sorted(prop_values))
+        else:
+          prop_values_tokens = [
+            v.split("-", 1)
+            for v in prop_values
+          ]
+          for toks in prop_values_tokens:
+            gn = "-".join(toks)
+            prfx = (toks[0] + "-")
+            if prfx in args.sort_prefixes:
+              prfx_idx = args.sort_prefixes.index(prfx)
+            else:
+              prfx_idx = len(args.sort_prefixes)
+            toks[0] = prfx_idx
+            toks[1] = gn
+
+          prop_values_sorted = sorted(
+            prop_values_tokens,
+            key = lambda toks: ( toks[0], toks[1] )
+          )
+          prop_values_sorted = " ".join([
+            tok[1]
+            for tok in prop_values_sorted
+          ])
         line = "\t".join([
           "```" + ucs,
           prop_key,
