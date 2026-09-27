@@ -1,5 +1,5 @@
 # A.5.1 U+3D228:䕼
-```U+3D228	kSEAL_SubstituteFor	D-06991 K-07013```
+```U+3D228	kSEAL_SubstituteFor	K-07013 D-06991```
 
 <img data-unicode="U+3D228" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/af164e08-123c-48ac-bdb6-772bf52532f5" />
 <img data-unicode="U+3ECE3..3ECE5" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/6f4a3420-464a-421f-9ba6-b5faafb8b0a3" />
@@ -72,7 +72,7 @@
 * 血部:	𧗎：醢也。从血菹聲。
 
 # A.5.7 U+3E0B3:槾
-```U+3E0B3	kSEAL_SubstituteFor	D-10147 K-10163```
+```U+3E0B3	kSEAL_SubstituteFor	K-10163 D-10147```
 
 <img data-unicode="U+3E0B3" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/e0c8dc94-936e-4179-a72e-4599c13eaf91" />
 <img data-unicode="U+3F9EE..3F9F0" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/5aee014e-4975-40c5-9ded-2ce81d105e49" />
@@ -83,7 +83,7 @@
 * 金部:	<sub>鏝：𨮯杇也。从金曼聲。</sub>鏝：或从木。臣鉉等案、木部巳有。此重出。
 
 # A.5.8 U+3F38D:𢱀
-```U+3F38D	kSEAL_SubstituteFor	D-03795 K-03818```
+```U+3F38D	kSEAL_SubstituteFor	K-03818 D-03795```
 
 <img data-unicode="U+3DF97..3DF98" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/64662c8d-71fd-4f04-9cee-ceecb7f17f89" />
 <img data-unicode="U+3DF99" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/1b428444-ee10-47c3-b2e5-a06964c4eb81" />

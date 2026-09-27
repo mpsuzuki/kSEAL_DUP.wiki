@@ -13,7 +13,7 @@
 * 艸部: 苖：蓨也。從艸由聲。臣鍇曰、下從由。即爾雅注云未詳也。田溺反。臣次立曰、前巳有此重出。
 
 # A.4.2 U+3D72D:誤
-```U+3D72D	kSEAL_SubstituteFor	C-01856 TH-01791```
+```U+3D72D	kSEAL_SubstituteFor	TH-01791 C-01856```
 
 <img data-unicode="U+3D72D" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/f51e7032-0afc-418e-b429-f5d0d8887fb7" />
 <img data-unicode="U+3D75A..3D75B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/b47c1296-4e4b-479c-9415-9e6755d0d2a1" />
@@ -30,7 +30,7 @@
 * 言部:	誤：謬也。从言吳聲。
 
 # A.4.3 U+3D72E:詿
-```U+3D72E	kSEAL_SubstituteFor	C-01855 TH-01790```
+```U+3D72E	kSEAL_SubstituteFor	TH-01790 C-01855```
 
 <img data-unicode="U+3D72E" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/14439553-9875-4d6e-9997-f8b1cdad6600" />
 <img data-unicode="U+3D75A..3D75B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/b47c1296-4e4b-479c-9415-9e6755d0d2a1" />
@@ -41,7 +41,7 @@
 * 言部:	詿：誤也。从言隹省聲。古賣切。
 
 # A.4.4 U+3E003:柅
-```U+3E003	kSEAL_SubstituteFor	C-04311 D-04175 TH-04191```
+```U+3E003	kSEAL_SubstituteFor	TH-04191 C-04311 D-04175```
 
 <img data-unicode="U+3E003" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/106bd0a3-d99b-4760-b523-c421df3b3345" />
 <img data-unicode="U+3E11A..3E11B" width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/85358f5f-6d3b-4dab-b128-71615b5be32f" />
